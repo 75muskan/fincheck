@@ -1,0 +1,6 @@
+{
+  "name": "FinCheck",
+  "description": "Indian Fintech Advisor that analyzes financial documents and Terms & Conditions into Green Flags, Red Flags (Hidden Charges), and a 3-Line Summary in simple Hinglish/English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">FinCheck</string>
+    <string name="app_subtitle">Indian Fintech T&amp;C Advisor</string>
+    <string name="advisor_badge_label">Zero-Hallucination Check</string>
+    <string name="language_label">Answer Style</string>
+    <string name="input_card_title">Document ya T&amp;C dein</string>
+    <string name="input_placeholder">Yahan loan agreement, credit card T&amp;C, insurance policy, ya UPI mandate text paste karein...</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_upload_pdf">PDF / TXT</string>
+    <string name="action_pick_photo">Photo / Screenshot</string>
+    <string name="action_analyze">Analyze Document</string>
+    <string name="action_analyzing">Reading Document…</string>
+    <string name="action_copy_report">Copy</string>
+    <string name="action_share_report">Share</string>
+    <string name="action_retry">Try Again</string>
+    <string name="section_green_flags">Green Flags</string>
+    <string name="section_red_flags">Red Flags (Hidden Charges)</string>
+    <string name="section_three_line_summary">3-Line Summary</string>
+    <string name="empty_green_flags">Document me koi explicit customer-friendly green flag mention nahi mila.</string>
+    <string name="empty_red_flags">Document ke text me koi explicit hidden charge ya red flag mention nahi mila.</string>
+    <string name="grounded_footer">Strictly document-based analysis — document se bahar ki koi baat nahi jodi gayi hai.</string>
+    <string name="hero_title">Fine print ke hidden traps turant pakdein</string>
+    <string name="hero_subtitle">Apna loan, credit card, ya fintech T&amp;C paste ya upload karein — simple Hinglish/English me seedha hisaab paayein.</string>
+    <string name="recent_checks_title">Recent Session Checks</string>
+    <string name="cd_remove_attachment">Remove attached document</string>
+    <string name="cd_copy_report">Copy analysis report</string>
+    <string name="cd_share_report">Share analysis report</string>
+    <string name="cd_hero_illustration">Financial contract magnifying glass illustration</string>
+    <string name="cd_app_emblem">FinCheck shield emblem</string>
+</resources>
