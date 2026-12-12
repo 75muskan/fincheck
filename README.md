@@ -21,9 +21,9 @@ Financial documents are often long and filled with complex legal jargon, hidden 
 
 ## 📱 App Preview
 
-| Upload / Input Screen | Risk & Summary Analysis | searched history |
+| Upload / Input Screen | Risk & Summary Analysis | Searched History |
 | :---: | :---: | :---: |
-| <img src="fin_images/a.jpeg" width="220"/> | <img src="fin_images/b.jpeg" width="220"/> | <img src="fin_images/c.jpeg" width="220"/> |
+| <img src="fin_images/a.jpeg" width="220" alt="Upload or Input Screen"/> | <img src="fin_images/b.jpeg" width="220" alt="Risk and Summary Analysis Screen"/> | <img src="fin_images/c.jpeg" width="220" alt="Searched History Screen"/> |
 
 ---
 
@@ -58,7 +58,8 @@ Financial documents are often long and filled with complex legal jargon, hidden 
 ---
 
 ## ⚙️ Setup & Local Run
-1. Clone the repository:
+
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/75muskan/fincheck.git](https://github.com/75muskan/fincheck.git)
    cd fincheck
