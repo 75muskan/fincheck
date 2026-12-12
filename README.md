@@ -21,7 +21,7 @@ Financial documents are often long and filled with complex legal jargon, hidden 
 
 ## 📱 App Preview
 
-| Upload / Input Screen | Risk & Summary Analysis | Red & Green Flags |
+| Upload / Input Screen | Risk & Summary Analysis | searched history |
 | :---: | :---: | :---: |
 | <img src="fincheck_img/a.jpeg" width="220"/> | <img src="fincheck_img/b.jpeg" width="220"/> | <img src="fincheck_img/c.jpeg" width="220"/> |
 
