@@ -25,8 +25,6 @@ Financial documents are often long and filled with complex legal jargon, hidden 
 | :---: | :---: | :---: |
 | <img src="fin_images/a.jpeg" width="220"/> | <img src="fin_images/b.jpeg" width="220"/> | <img src="fin_images/c.jpeg" width="220"/> |
 
-*(Update the image filenames above to match the exact files inside `fincheck_img/`)*
-
 ---
 
 ## ✨ Key Features
