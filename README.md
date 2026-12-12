@@ -1,21 +1,21 @@
 # 💳 FinCheck — AI-Powered Financial Document Analyzer
 
-**FinCheck** ek AI-driven financial literacy aur risk-analysis tool hai jo complex financial aur legal documents (jaise loan agreements, credit card terms, aur insurance policies) ko simple aur actionable insights mein badalta hai.
+**FinCheck** is an AI-driven financial literacy and risk-analysis tool built to decode complex financial and legal documents (such as loan agreements, credit card terms, and insurance policies) into simple, actionable insights.
 
-> Built as a rapid MVP using **Google AI Studio (Gemini)** to solve real-world financial jargon challenges for everyday users.
+> Built as a rapid MVP using **Google AI Studio** and **Firebase AI Logic** to help everyday users understand financial jargon before signing agreements.
 
 ---
 
 ## 🎯 Problem Statement
-Financial documents aksar lambe hote hain aur unmein complex legal jargon, hidden fees, aur strict penalty clauses hote hain. Zyadatar users risks ko poori tarah samjhe bina agreements sign kar lete hain, jisse unexpected charges ya financial traps ka samna karna padta hai.
+Financial documents are often long and filled with complex legal jargon, hidden fees, and strict penalty clauses. Many users sign agreements without fully understanding the risks, leading to unexpected charges or unfavorable terms.
 
 ---
 
 ## 💡 The Solution
-**FinCheck** users ko financial documents upload ya paste karne ki suvidha deta hai aur unhe turant teen clear sections mein breakdown karke dikhata hai:
-* **📝 3-Line Crisp Summary:** Document ka main purpose plain aur jargon-free bhasha mein.
-* **🚩 Red Flags (Risks & Hidden Clauses):** High penalties, hidden charges, auto-renewal traps, ya unfavorable terms highlight karta hai.
-* **✅ Green Flags (Benefits & Safe Terms):** User-friendly clauses, waivers, aur positive financial terms dikhata hai.
+**FinCheck** lets users submit financial documents and breaks them down into three clear sections:
+* **📝 3-Line Crisp Summary:** The core purpose of the document in plain, jargon-free language.
+* **🚩 Red Flags (Risks & Hidden Clauses):** Highlights high penalties, hidden charges, auto-renewal traps, or unfavorable terms.
+* **✅ Green Flags (Benefits & Safe Terms):** Points out user-friendly clauses, waivers, and positive financial terms.
 
 ---
 
@@ -25,44 +25,42 @@ Financial documents aksar lambe hote hain aur unmein complex legal jargon, hidde
 | :---: | :---: | :---: |
 | <img src="fincheck_img/upload.png" width="220"/> | <img src="fincheck_img/summary.png" width="220"/> | <img src="fincheck_img/flags.png" width="220"/> |
 
-*(Note: `fincheck_img` folder mein apni actual screenshots ke exact filenames yahan update karein)*
+*(Update the image filenames above to match the exact files inside `fincheck_img/`)*
 
 ---
 
 ## ✨ Key Features
-* **Instant Document Analysis:** Financial PDFs ya text upload/paste karke kuch hi seconds mein structured insights paayein.
-* **Actionable Risk Categorization:** Risks (**Red Flags**) aur benefits (**Green Flags**) ka clear visual separation.
-* **Multilingual Accessibility:** English, Hindi, aur Hinglish mein samajhne layak explanations taaki har user informed decision le sake.
-* **Privacy-First Design:** Personal financial records ke liye data sensitivity aur privacy ko dhyan mein rakh kar banaya gaya.
+* **Multimodal OCR & Document Input:** Analyze pasted/uploaded financial text or scanned/image documents quickly.
+* **Actionable Risk Categorization:** Clear separation between risks (**Red Flags**) and benefits (**Green Flags**).
+* **30-Day PIN-Protected History:** Local history vault protected with **PBKDF2** PIN hashing so users can revisit past checks securely.
+* **Privacy-First Architecture:** Uses **Firebase AI Logic** with **App Check** and environment templates (`.env.example`) instead of exposing client-side API keys.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
-* **AI Engine:** Google Gemini (via Google AI Studio)
-* **Prompt Engineering:** Structured system instructions for consistent output formatting (3-Line Summary + Red/Green Flags)
-* **Frontend / Prototyping:** Google AI Studio Web App / React *(apne exact exported stack ke hisaab se update karein)*
-* **Configuration:** Environment variables via `.env.example`
+* **AI & Backend:** Google AI Studio, Google Gemini, and **Firebase AI Logic** (with **Firebase App Check**)
+* **Security & Storage:** **PBKDF2** PIN protection for a 30-day local history flow
+* **Prompt Engineering:** Structured system instructions for consistent output (**3-Line Summary**, **Red Flags**, and **Green Flags**)
+* **Project & Config:** `.env.example`, `metadata.json`, and Android/Gradle project files (`app/`, `build.gradle.kts`)
 
 ---
 
 ## 🚀 How It Works (User Flow)
-1. **Upload:** User koi financial document (jaise personal loan agreement) upload ya paste karta hai.
-2. **Process:** Gemini model custom financial-risk system prompts ke zariye text ko analyze karta hai.
-3. **Review:** Sign karne se pehle user ko **3-Line Summary**, **Red Flags**, aur **Green Flags** milte hain.
+1. **Input / Scan:** The user provides or scans a financial document (such as a personal loan agreement or policy terms).
+2. **Analyze:** The model evaluates the content using structured financial-risk instructions.
+3. **Review & Revisit:** The user gets a **3-Line Summary**, **Red Flags**, and **Green Flags**, and can access saved checks in PIN-protected history.
 
 ---
 
 ## 🔮 Future Roadmap (Product Vision)
-Next iterations ke liye planned enhancements:
-* [ ] **OCR & Image Upload:** Physical paper documents ke liye direct camera scan support.
-* [ ] **PIN-Protected History:** Past document checks ko securely revisit karne ke liye local history vault.
-* [ ] **Interactive Q&A Chat:** Follow-up sawaal poochne ki suvidha (jaise *"What happens if I miss one EMI?"*).
-* [ ] **Comparison Mode:** Do loan ya credit card offers ka side-by-side comparison.
+* [ ] **Interactive Q&A Chat:** Ask follow-up questions on a document (e.g., *"What happens if I miss one EMI?"*).
+* [ ] **Comparison Mode:** Compare two loan or credit card offers side-by-side.
+* [ ] **Broader Language Support:** Expanded localized explanations for everyday users.
 
 ---
 
 ## ⚙️ Setup & Local Run
-1. Repository clone karein:
+1. Clone the repository:
    ```bash
    git clone [https://github.com/75muskan/fincheck.git](https://github.com/75muskan/fincheck.git)
    cd fincheck
