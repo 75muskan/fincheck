@@ -23,7 +23,7 @@ Financial documents are often long and filled with complex legal jargon, hidden 
 
 | Upload / Input Screen | Risk & Summary Analysis | searched history |
 | :---: | :---: | :---: |
-| <img src="fincheck_img/a.jpeg" width="220"/> | <img src="fincheck_img/b.jpeg" width="220"/> | <img src="fincheck_img/c.jpeg" width="220"/> |
+| <img src="fin_images/a.jpeg" width="220"/> | <img src="fin_images/b.jpeg" width="220"/> | <img src="fin_images/c.jpeg" width="220"/> |
 
 *(Update the image filenames above to match the exact files inside `fincheck_img/`)*
 
